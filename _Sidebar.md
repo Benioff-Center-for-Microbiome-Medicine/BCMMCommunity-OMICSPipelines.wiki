@@ -4,7 +4,7 @@
 
 * [16S Pipelines](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCCMCommunity-NGSPipelines/wiki/16S-Sequencing)
 
-* [Metagenomic Pipelines](https://github.com/chhedilalgupta009/CommunityPipelines/wiki/Metagenomics-Pipeline)
+* [Metagenomic Pipelines](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCCMCommunity-NGSPipelines/wiki/Metagenomics)
 
 * [Data Integration Pipelines](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCCMCommunity-NGSPipelines/wiki/Data-Integration)
 
