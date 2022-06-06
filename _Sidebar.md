@@ -1,17 +1,19 @@
 **Wiki**
 
-* [Home](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-NGSPipelines/wiki)
+* [Home](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-OMICSPipelines/wiki)
 
-* [16S Pipelines](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-NGSPipelines/wiki/16S-Sequencing)
+* [16S Pipelines](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-OMICSPipelines/wiki/16S-Sequencing)
 
-* [Metagenomic Pipelines](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-NGSPipelines/wiki/Metagenomics)
+* [Metagenomic Pipelines](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-OMICSPipelines/wiki/Metagenomics)
 
-* [Data Integration Pipelines](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-NGSPipelines/wiki/Data-Integration)
+* [Data Integration Pipelines](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-OMICSPipelines/wiki/Data-Integration)
 
-* [ITS Pipeline](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-NGSPipelines/wiki/Fungal-ITS)
+* [ITS Pipeline](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-OMICSPipelines/wiki/Fungal-ITS)
 
-* [Microbial RNA-Seq Pipeline](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-NGSPipelines/wiki/Microbial-RNA-Seq)
+* [Microbial RNA-Seq Pipeline](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-OMICSPipelines/wiki/Microbial-RNA-Seq)
 
-* [Metabolomic Pipelines](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCmMCommunity-NGSPipelines/wiki/Metabolomics)
+* [Metabolomic Pipelines](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-OMICSPipelines/wiki/Metabolomics)
 
-* [Wet-lab protocols](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-NGSPipelines/wiki/Laboratory-Protocols)
+* [Wet-lab protocols](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-OMICSPipelines/wiki/Laboratory-Protocols)
+
+* [Educational Resources](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-OMICSPipelines/wiki/Educational-Materials)
