@@ -1,1 +1,1 @@
-Welcome to the BCMMCommunity - NGSPipelines wiki!
+Welcome to the BCMMCommunity - OMICSPipelines wiki!
