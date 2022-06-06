@@ -1,4 +1,4 @@
-# Microbial RNA Seq Pipeline
+# Microbial RNA-Seq Pipeline
 
 Information about available microbial RNA-Seq (meta-transcriptomics) sequencing data pre-processing and analysis pipelines developed by BCMM community (Lab specific).
 
