@@ -2,18 +2,15 @@
 Information about available multi-omics (for eg, microbiome-metabolome data) data integration and analysis pipelines developed by BCMM community (Lab specific).
 
 # Turnbaugh Lab
-### Author: Cecilia Noecker
+Author: Cecilia Noecker
 
-* **MIMOSA2 Pipeline** - An R package and web application for model-based integrative analysis of microbiome and metabolome datasets.
+* **MIMOSA2 Pipeline** 
 
-    _**Link:** https://borenstein-lab.github.io/MIMOSA2shiny/_
+    <sub>**Link:** https://borenstein-lab.github.io/MIMOSA2shiny/
 
-    _**Citation:** Noecker et al. "MIMOSA2: a metabolic network-based tool for inferring mechanism-supported relationships in microbiome‐. 
-     metabolome data." Bioinformatics 38.6 (2022): 1615-1623._
+    <sub>**Short Info:** MIMOSA2 uses paired microbiome-metabolite data to analyze microbiome driven metabolite differences. MIMOSA2 specifically builds off the MIMOSA infrastructure (https://github.com/borenstein-lab/MIMOSA) by utilizing an improved statistical algorithm to quantify relationships between taxa and metabolites while offering unique methods of constructing community metabolic associations from a wider range of data formats. MIMOSA2 is available as both an R package and web application for model-based integrative analysis of microbiome and metabolome datasets.
 
+    <sub>**Last update:** January 2022
 
-
-* Hand-on tutorial on Multi-omics data analysis
-
-    _**Link:** https://cnoecker.github.io/MultiOmicsTutorial/index.html_
+    <sub>**Citation:** Noecker et al. "MIMOSA2: a metabolic network-based tool for inferring mechanism-supported relationships in microbiome‐metabolome data." Bioinformatics 38.6 (2022): 1615-1623.
 
