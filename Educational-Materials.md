@@ -6,7 +6,7 @@ This page contains information about available educational and training resource
 
 ### Author: Jordan Bisanz and Cecillia Noecker
 
-* **Workshop series on amplicon sequencing data processing, statistical, and related computational analysis**
+* **Workshop tutorial on amplicon sequencing data processing, statistical, and related computational analysis**
    
    <sub>**Link:** https://jbisanz.github.io/MicrobiomeWorkshop2020/
 
