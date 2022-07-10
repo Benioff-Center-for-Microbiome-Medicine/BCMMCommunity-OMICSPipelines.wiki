@@ -14,6 +14,8 @@
 
 * [Metabolomic Pipelines](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-OMICSPipelines/wiki/Metabolomics)
 
+* [Non-microbiome Pipelines](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-OMICSPipelines/wiki/Non-microbiome-data-resources)
+
 * [Wet-lab protocols](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-OMICSPipelines/wiki/Laboratory-Protocols)
 
 * [Educational Resources](https://github.com/Benioff-Center-for-Microbiome-Medicine/BCMMCommunity-OMICSPipelines/wiki/Educational-Materials)
