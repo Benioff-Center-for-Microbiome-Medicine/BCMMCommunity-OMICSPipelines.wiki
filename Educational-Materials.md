@@ -34,6 +34,17 @@ This page contains information about available educational and training resource
    <sub>**Workshop Year:** Spring 2022
 
 
+### Author/Tutor: Sergio Baranzini
+
+* **Hands-on introduction to the SPOKE**
+   
+   <sub>**Link:** https://ucsf.app.box.com/s/pkeudhp70syim38py5wgnnv87uc02gc4
+
+   <sub>**Short Info:** This is a hand-on tutorial video on introduction to the SPOKE (a large biomedical knowledge graph that connects information from multiple biological databases) [Neighborhood Explorer](https://spoke.rbvi.ucsf.edu/).
+
+   <sub>**Workshop Year:** February 2022 
+
+
 
 
 
